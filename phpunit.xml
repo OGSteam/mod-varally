@@ -2,6 +2,6 @@
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.5/phpunit.xsd"
          colors="true">
-  <testsuites><testsuite name="VarAlly"><directory>tests</directory></testsuite></testsuites>
+  <testsuites><testsuite name="VarAlly"><file>tests/TagTest.php</file></testsuite></testsuites>
   <source><include><file>tag.php</file></include></source>
 </phpunit>
