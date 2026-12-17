@@ -12,6 +12,7 @@ if (!defined('IN_SPYOGAME')) die('Hacking attempt');
  *
  */
 require_once('./config/id.php');
+require_once __DIR__ . '/tag.php';
 
 
 $sql = 'SELECT `value` FROM `'.TABLE_MOD_CFG.'` WHERE `config`=\'tblAlly\'';
@@ -83,10 +84,6 @@ global $tblSpy;
  * Verification des tags et suppression des ; excedentaires
  * @param string $tag Le tag a vérifier
  */
-function check_tag ( &$tag ) {
-	if (substr($tag,0,1) == ';') $tag = substr($tag,1);
-	if (substr($tag,-1) == ';') $tag = substr($tag,0,strlen($tag)-1);
-}
 
 /**
  * Affiche les statistiques
