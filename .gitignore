@@ -1,4 +1,4 @@
-/vendor/
+/tests/vendor/
 /coverage.xml
 /.phpunit.cache/
 /.phpunit.result.cache
